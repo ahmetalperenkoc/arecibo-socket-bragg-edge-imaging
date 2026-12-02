@@ -1,0 +1,13 @@
+# ONCat data (download separately; see README) and generated results
+data/
+results/
+# figures are produced by the scripts and are not version-controlled
+*.png
+*.pdf
+*.svg
+# MATLAB and OS files
+*.asv
+*.m~
+.DS_Store
+Thumbs.db
+desktop.ini

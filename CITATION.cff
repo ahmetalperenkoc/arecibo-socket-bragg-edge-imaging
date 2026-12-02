@@ -1,0 +1,63 @@
+cff-version: 1.2.0
+message: >-
+  If you use this analysis software, please cite this repository. If you use
+  the underlying neutron-imaging datasets, please additionally cite the
+  corresponding ONCat dataset or datasets.
+title: "Bragg-edge imaging analysis of the Arecibo Telescope cable sockets"
+type: software
+authors:
+  - given-names: "Ahmet Alperen"
+    family-names: "Koç"
+    orcid: "https://orcid.org/0000-0002-9553-1191"
+  - given-names: "Florencia"
+    family-names: "Malamud"
+    orcid: "https://orcid.org/0000-0003-4987-2419"
+version: 2.0.0
+repository-code: "https://github.com/ahmetalperenkoc/arecibo-socket-bragg-edge-imaging"
+url: "https://github.com/ahmetalperenkoc/arecibo-socket-bragg-edge-imaging"
+license: BSD-3-Clause
+abstract: >-
+  MATLAB pipeline, wavelength windows, masks, wire-axis annotations and Zn
+  cross section used to reproduce the Bragg-edge imaging (BEI) analysis of the
+  recovered Arecibo Telescope socket sections M8N and B12W, including the BEI
+  maps and crystallographic-texture alignment distributions, from the public
+  normalized ONCat data.
+keywords:
+  - neutron imaging
+  - Bragg-edge imaging
+  - neutron radiography
+  - neutron computed tomography
+  - texture
+  - zinc
+  - Arecibo Telescope
+references:
+  - type: article
+    authors:
+      - family-names: "Cai"
+        given-names: "Xiao Xiao"
+      - family-names: "Kittelmann"
+        given-names: "Thomas"
+    title: "NCrystal: A library for thermal neutron transport"
+    journal: "Computer Physics Communications"
+    volume: 246
+    start: 106851
+    year: 2020
+    doi: "10.1016/j.cpc.2019.07.015"
+  - type: data
+    authors:
+      - name: "Oak Ridge National Laboratory"
+    title: "Bragg edge imaging (BEI) of B12W and M8N socket sections of the Arecibo telescope"
+    doi: "10.14461/oncat.data/3422267"
+    url: "https://doi.org/10.14461/oncat.data/3422267"
+  - type: data
+    authors:
+      - name: "Oak Ridge National Laboratory"
+    title: "Neutron computed tomography of B12W and M8N socket sections of the Arecibo telescope"
+    doi: "10.14461/oncat.data/3422268"
+    url: "https://doi.org/10.14461/oncat.data/3422268"
+  - type: data
+    authors:
+      - name: "Oak Ridge National Laboratory"
+    title: "Neutron radiographs of B12W and M8N socket sections of the Arecibo telescope"
+    doi: "10.14461/oncat.data/3422269"
+    url: "https://doi.org/10.14461/oncat.data/3422269"
